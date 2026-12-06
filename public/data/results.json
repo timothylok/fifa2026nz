@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:22:30.506756+00:00",
+  "generated_at": "2026-12-06T15:25:18.662918+00:00",
   "n_simulations": 10000,
   "as_of": "2026-07-19",
   "completed_matches": [
@@ -994,13 +994,13 @@
       "name": "Spain",
       "win_pct": 100.0,
       "raw_win_pct": 100.0,
-      "elo": 1934.8
+      "elo": 1934.9
     },
     {
       "name": "Iraq",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1554.1
+      "elo": 1554.2
     },
     {
       "name": "United Arab Emirates",
@@ -1048,7 +1048,7 @@
       "name": "Korea Republic",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1691.6
+      "elo": 1691.5
     },
     {
       "name": "USA",
@@ -1060,7 +1060,7 @@
       "name": "Bosnia and Herzegovina",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1542.3
+      "elo": 1542.4
     },
     {
       "name": "Jamaica",
@@ -1090,25 +1090,25 @@
       "name": "IR Iran",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1683.9
+      "elo": 1684.0
     },
     {
       "name": "Sierra Leone",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1456.8
+      "elo": 1456.7
     },
     {
       "name": "South Africa",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1667.2
+      "elo": 1667.1
     },
     {
       "name": "Angola",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1491.5
+      "elo": 1491.6
     },
     {
       "name": "Kuwait",
@@ -1174,7 +1174,7 @@
       "name": "Egypt",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1687.5
+      "elo": 1687.6
     },
     {
       "name": "Scotland",
@@ -1222,7 +1222,7 @@
       "name": "T\u00fcrkiye",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1580.8
+      "elo": 1580.7
     },
     {
       "name": "Republic of Ireland",
@@ -1300,7 +1300,7 @@
       "name": "Cura\u00e7ao",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1555.3
+      "elo": 1555.4
     },
     {
       "name": "Bolivia",
@@ -1366,13 +1366,13 @@
       "name": "Germany",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1774.2
+      "elo": 1774.5
     },
     {
       "name": "Chile",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1499.3
+      "elo": 1499.4
     },
     {
       "name": "Syria",
@@ -1384,13 +1384,13 @@
       "name": "Zambia",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1414.9
+      "elo": 1415.0
     },
     {
       "name": "C\u00f4te d'Ivoire",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1740.9
+      "elo": 1740.7
     },
     {
       "name": "Togo",
@@ -1414,7 +1414,7 @@
       "name": "Northern Ireland",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1416.5
+      "elo": 1416.6
     },
     {
       "name": "China",
@@ -1474,7 +1474,7 @@
       "name": "Hungary",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1461.4
+      "elo": 1460.7
     },
     {
       "name": "Belgium",
@@ -1486,7 +1486,7 @@
       "name": "Luxembourg",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1427.6
+      "elo": 1427.7
     },
     {
       "name": "Trinidad and Tobago",
@@ -1504,7 +1504,7 @@
       "name": "Cyprus",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1336.6
+      "elo": 1336.4
     },
     {
       "name": "Honduras",
@@ -1540,7 +1540,7 @@
       "name": "Cabo Verde",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1548.6
+      "elo": 1549.2
     },
     {
       "name": "Kenya",
@@ -1552,7 +1552,7 @@
       "name": "Madagascar",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1402.6
+      "elo": 1402.3
     },
     {
       "name": "Andorra",
@@ -1582,7 +1582,7 @@
       "name": "Botswana",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1457.5
+      "elo": 1457.2
     },
     {
       "name": "Lithuania",
@@ -1606,7 +1606,7 @@
       "name": "China PR",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1417.5
+      "elo": 1417.6
     },
     {
       "name": "Ecuador",
@@ -1636,7 +1636,7 @@
       "name": "Libya",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1473.8
+      "elo": 1473.9
     },
     {
       "name": "Niger",
@@ -1654,7 +1654,7 @@
       "name": "Eswatini",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1425.9
+      "elo": 1426.0
     },
     {
       "name": "United States Virgin Islands",
@@ -1666,13 +1666,13 @@
       "name": "Liberia",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1424.0
+      "elo": 1424.1
     },
     {
       "name": "Rwanda",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1484.2
+      "elo": 1483.3
     },
     {
       "name": "Grenada",
@@ -1690,7 +1690,7 @@
       "name": "Oman",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1407.2
+      "elo": 1407.4
     },
     {
       "name": "El Salvador",
@@ -1714,7 +1714,7 @@
       "name": "Benin",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1423.3
+      "elo": 1423.0
     },
     {
       "name": "Sudan",
@@ -1732,13 +1732,13 @@
       "name": "Seychelles",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1459.7
+      "elo": 1459.6
     },
     {
       "name": "Comoros",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1447.1
+      "elo": 1447.0
     },
     {
       "name": "North Korea",
@@ -1792,7 +1792,7 @@
       "name": "Ethiopia",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1409.2
+      "elo": 1409.4
     },
     {
       "name": "Saint Kitts and Nevis",
@@ -1906,7 +1906,7 @@
       "name": "Mauritania",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1403.5
+      "elo": 1403.6
     },
     {
       "name": "Malta",
@@ -1948,7 +1948,7 @@
       "name": "Burundi",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1448.4
+      "elo": 1448.3
     },
     {
       "name": "Martinique",
@@ -1978,7 +1978,7 @@
       "name": "Malaysia",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1437.6
+      "elo": 1437.7
     },
     {
       "name": "Liechtenstein",
@@ -2056,7 +2056,7 @@
       "name": "Gabon",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1448.0
+      "elo": 1447.9
     },
     {
       "name": "Tajikistan",
@@ -2074,7 +2074,7 @@
       "name": "Mozambique",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1422.7
+      "elo": 1423.1
     },
     {
       "name": "Barbados",
@@ -2146,7 +2146,7 @@
       "name": "South Sudan",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1403.5
+      "elo": 1403.9
     },
     {
       "name": "Papua New Guinea",
@@ -2218,7 +2218,7 @@
       "name": "UAE",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1469.3
+      "elo": 1469.1
     },
     {
       "name": "Puerto Rico",
@@ -2248,7 +2248,7 @@
       "name": "Mauritius",
       "win_pct": 0.0,
       "raw_win_pct": 0.0,
-      "elo": 1471.8
+      "elo": 1471.9
     },
     {
       "name": "Eritrea",
@@ -2270,9 +2270,9 @@
       "group": "A",
       "home": "Mexico",
       "away": "Korea Republic",
-      "home_win": 0.3562,
+      "home_win": 0.3563,
       "draw": 0.2669,
-      "away_win": 0.3769
+      "away_win": 0.3768
     },
     {
       "group": "A",
@@ -2288,7 +2288,7 @@
       "away": "Korea Republic",
       "home_win": 0.3514,
       "draw": 0.2668,
-      "away_win": 0.3818
+      "away_win": 0.3817
     },
     {
       "group": "A",
@@ -2302,7 +2302,7 @@
       "group": "A",
       "home": "Korea Republic",
       "away": "Czechia",
-      "home_win": 0.4597,
+      "home_win": 0.4596,
       "draw": 0.2596,
       "away_win": 0.2808
     },
@@ -2310,7 +2310,7 @@
       "group": "B",
       "home": "Canada",
       "away": "Bosnia and Herzegovina",
-      "home_win": 0.4602,
+      "home_win": 0.4601,
       "draw": 0.2595,
       "away_win": 0.2804
     },
@@ -2344,7 +2344,7 @@
       "away": "Switzerland",
       "home_win": 0.2428,
       "draw": 0.2508,
-      "away_win": 0.5065
+      "away_win": 0.5064
     },
     {
       "group": "B",
@@ -2360,7 +2360,7 @@
       "away": "Scotland",
       "home_win": 0.359,
       "draw": 0.267,
-      "away_win": 0.3741
+      "away_win": 0.374
     },
     {
       "group": "C",
@@ -2406,7 +2406,7 @@
       "group": "D",
       "home": "Australia",
       "away": "T\u00fcrkiye",
-      "home_win": 0.4251,
+      "home_win": 0.4252,
       "draw": 0.264,
       "away_win": 0.3109
     },
@@ -2422,7 +2422,7 @@
       "group": "D",
       "home": "Australia",
       "away": "Paraguay",
-      "home_win": 0.3861,
+      "home_win": 0.3862,
       "draw": 0.2667,
       "away_win": 0.3472
     },
@@ -2454,33 +2454,33 @@
       "group": "E",
       "home": "C\u00f4te d'Ivoire",
       "away": "Ecuador",
-      "home_win": 0.416,
-      "draw": 0.2648,
-      "away_win": 0.3191
+      "home_win": 0.4159,
+      "draw": 0.2649,
+      "away_win": 0.3192
     },
     {
       "group": "E",
       "home": "C\u00f4te d'Ivoire",
       "away": "Germany",
-      "home_win": 0.346,
+      "home_win": 0.3457,
       "draw": 0.2666,
-      "away_win": 0.3874
+      "away_win": 0.3877
     },
     {
       "group": "E",
       "home": "C\u00f4te d'Ivoire",
       "away": "Cura\u00e7ao",
-      "home_win": 0.4866,
+      "home_win": 0.4865,
       "draw": 0.2549,
-      "away_win": 0.2585
+      "away_win": 0.2586
     },
     {
       "group": "E",
       "home": "Ecuador",
       "away": "Germany",
-      "home_win": 0.2997,
+      "home_win": 0.2995,
       "draw": 0.2626,
-      "away_win": 0.4377
+      "away_win": 0.4379
     },
     {
       "group": "E",
@@ -2494,9 +2494,9 @@
       "group": "E",
       "home": "Germany",
       "away": "Cura\u00e7ao",
-      "home_win": 0.5087,
-      "draw": 0.2503,
-      "away_win": 0.241
+      "home_win": 0.5089,
+      "draw": 0.2502,
+      "away_win": 0.2409
     },
     {
       "group": "F",
@@ -2504,13 +2504,13 @@
       "away": "Japan",
       "home_win": 0.3617,
       "draw": 0.267,
-      "away_win": 0.3712
+      "away_win": 0.3713
     },
     {
       "group": "F",
       "home": "Netherlands",
       "away": "Sweden",
-      "home_win": 0.482,
+      "home_win": 0.4819,
       "draw": 0.2558,
       "away_win": 0.2623
     },
@@ -2552,7 +2552,7 @@
       "away": "New Zealand",
       "home_win": 0.4319,
       "draw": 0.2633,
-      "away_win": 0.3049
+      "away_win": 0.3048
     },
     {
       "group": "G",
@@ -2566,7 +2566,7 @@
       "group": "G",
       "home": "IR Iran",
       "away": "Egypt",
-      "home_win": 0.3643,
+      "home_win": 0.3642,
       "draw": 0.267,
       "away_win": 0.3687
     },
@@ -2592,7 +2592,7 @@
       "away": "Egypt",
       "home_win": 0.4265,
       "draw": 0.2638,
-      "away_win": 0.3096
+      "away_win": 0.3097
     },
     {
       "group": "H",
@@ -2600,7 +2600,7 @@
       "away": "Uruguay",
       "home_win": 0.3274,
       "draw": 0.2656,
-      "away_win": 0.4071
+      "away_win": 0.407
     },
     {
       "group": "H",
@@ -2614,9 +2614,9 @@
       "group": "H",
       "home": "Saudi Arabia",
       "away": "Cabo Verde",
-      "home_win": 0.4206,
-      "draw": 0.2644,
-      "away_win": 0.315
+      "home_win": 0.4203,
+      "draw": 0.2645,
+      "away_win": 0.3152
     },
     {
       "group": "H",
@@ -2630,17 +2630,17 @@
       "group": "H",
       "home": "Uruguay",
       "away": "Cabo Verde",
-      "home_win": 0.4626,
-      "draw": 0.2591,
-      "away_win": 0.2783
+      "home_win": 0.4622,
+      "draw": 0.2592,
+      "away_win": 0.2786
     },
     {
       "group": "H",
       "home": "Spain",
       "away": "Cabo Verde",
-      "home_win": 0.619,
-      "draw": 0.2178,
-      "away_win": 0.1632
+      "home_win": 0.6187,
+      "draw": 0.2179,
+      "away_win": 0.1634
     },
     {
       "group": "I",
@@ -2662,9 +2662,9 @@
       "group": "I",
       "home": "France",
       "away": "Norway",
-      "home_win": 0.4198,
+      "home_win": 0.4199,
       "draw": 0.2645,
-      "away_win": 0.3157
+      "away_win": 0.3156
     },
     {
       "group": "I",
@@ -2678,7 +2678,7 @@
       "group": "I",
       "home": "Senegal",
       "away": "Norway",
-      "home_win": 0.3622,
+      "home_win": 0.3623,
       "draw": 0.267,
       "away_win": 0.3707
     },
@@ -2688,14 +2688,14 @@
       "away": "Norway",
       "home_win": 0.2548,
       "draw": 0.254,
-      "away_win": 0.4913
+      "away_win": 0.4912
     },
     {
       "group": "J",
       "home": "Argentina",
       "away": "Algeria",
       "home_win": 0.4857,
-      "draw": 0.2551,
+      "draw": 0.255,
       "away_win": 0.2593
     },
     {
@@ -2726,7 +2726,7 @@
       "group": "J",
       "home": "Algeria",
       "away": "Jordan",
-      "home_win": 0.4339,
+      "home_win": 0.4338,
       "draw": 0.263,
       "away_win": 0.3031
     },
@@ -2798,7 +2798,7 @@
       "group": "L",
       "home": "Ghana",
       "away": "England",
-      "home_win": 0.1771,
+      "home_win": 0.177,
       "draw": 0.2252,
       "away_win": 0.5977
     },
@@ -2806,7 +2806,7 @@
       "group": "L",
       "home": "Ghana",
       "away": "Croatia",
-      "home_win": 0.2856,
+      "home_win": 0.2855,
       "draw": 0.2604,
       "away_win": 0.454
     },
